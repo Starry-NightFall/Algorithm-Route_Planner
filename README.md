@@ -124,4 +124,11 @@ Files are checked before loading, so a damaged file never replaces the current m
 |---|---|
 | `route_planner.c` | Complete source code; a contents table and syllabus map are at the top |
 | `Route_Planner_Project_Report.docx` | Full project report |
+| `screenshots/` | Images used in this README |
 
+## Limitations
+
+- Demo distances, times, fares and traffic are illustrative, not live data.
+- Roads are two-way only.
+- Up to 60 places and 400 roads.
+- The map is a schematic diagram, not to scale.
